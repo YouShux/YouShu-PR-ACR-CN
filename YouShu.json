@@ -1,7 +1,7 @@
 {
     "author":  "YouShu",
-    "version":  "1.0.4.7",
-    "description":  "閺€顖涘瘮閺冦儵娈㈤妴渚€鐝梾鎾呯礉妤傛﹢姣︾拋鏉跨繁閸愭瑨閰遍敍灞藉讲閼奉亜鐣炬稊澶岀矋閸氬牏鍎归柨顔衡偓浣鼓佸蹇嬧偓涓礣妞嬪孩鐗哥粵澶岀搼閿涘矁鍤滅悰灞惧赴缁鳖澁绱掗弴瀛樻煀閸愬懎顔愰崜宥呯窔閺嶅洨顒锋い鐢垫畱瀵偓閸欐垶绁寸拠鏇熷灗DC閺屻儳婀呴敍灞炬箒娴犺缍嶉梻顕€顣介幋鏍付濮瑰偊绱滵C閸氬苯鎮曠拹瀛樺YouShu閸欏秹顩崫?",
+    "version":  "1.0.4.8",
+    "description":  "支持日随、高难，高难记得写轴，可自定义组合热键、模式、QT风格等等，自行探索！更新内容前往标签页的开发测试或DC查看，有任何问题或需求，DC同名贴找YouShu反馈哦!",
     "supportedJobs":  [
                           {
                               "job":  "WHM",
@@ -25,5 +25,5 @@
     "downloadUrl":  "https://raw.githubusercontent.com/YouShux/YouShu-PR-ACR-CN/main/YouShu.zip",
     "sourceRepositoryUrl":  "",
     "sponsorUrl":  "",
-    "sha256":  "ca4dccdd35660e9f690c4206f09e1ab6693c871311088e9a3d0fa985aab5be3c"
+    "sha256":  "3f37670b49c6a7818717e66d9a94bda57a038e43ff01e2226d13f46c957c1771"
 }
